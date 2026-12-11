@@ -1,0 +1,2 @@
+FROM granite-embedding:278m
+PARAMETER num_thread 4

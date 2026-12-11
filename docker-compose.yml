@@ -1,0 +1,115 @@
+name: getnet-multiagent
+
+x-app-env: &app-env
+  DATABASE_URL: postgres://getnet:getnet@postgres:5432/getnet
+  LLM_BASE_URL: ${LLM_BASE_URL:-http://ollama:11434/v1}
+  LLM_API_KEY: ${LLM_API_KEY:-ollama}
+  LLM_MODEL: ${LLM_MODEL:-getnet-chat}
+  # Em CPU, cada resposta leva mais tempo e as chamadas esperam na fila do Ollama.
+  LLM_TIMEOUT_MS: ${LLM_TIMEOUT_MS:-300000}
+  EMBED_BASE_URL: ${EMBED_BASE_URL:-http://ollama:11434/v1}
+  EMBED_MODEL: ${EMBED_MODEL:-getnet-embed}
+  SEARXNG_URL: http://searxng:8080
+  TZ: America/Sao_Paulo
+
+services:
+  postgres:
+    image: pgvector/pgvector:0.8.7-pg18
+    environment:
+      POSTGRES_USER: getnet
+      POSTGRES_PASSWORD: getnet
+      POSTGRES_DB: getnet
+    ports: ["127.0.0.1:5432:5432"]
+    volumes: [pgdata:/var/lib/postgresql]
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U getnet -d getnet"]
+      interval: 3s
+      retries: 20
+
+  ollama:
+    image: ollama/ollama:0.40.21
+    environment:
+      OLLAMA_KEEP_ALIVE: 24h
+      # Uma geração por vez: cada geração paralela reserva outro cache de contexto (4096 tokens) e estoura a memória do Docker.
+      OLLAMA_NUM_PARALLEL: "1"
+      OLLAMA_MAX_LOADED_MODELS: "2"
+    volumes: [ollama:/root/.ollama]
+    healthcheck:
+      test: ["CMD", "ollama", "list"]
+      interval: 5s
+      retries: 30
+
+  ollama-models:
+    image: ollama/ollama:0.40.21
+    depends_on:
+      ollama: { condition: service_healthy }
+    entrypoint: ["/bin/sh", "/models/init.sh"]
+    volumes: ["./infra/ollama:/models:ro"]
+    restart: "no"
+
+  searxng:
+    image: searxng/searxng:2026.12.6-410179429
+    volumes: ["./infra/searxng/settings.yml:/etc/searxng/settings.yml:ro"]
+    ports: ["127.0.0.1:8888:8080"]
+
+  prepare:
+    build: { context: ., target: runtime }
+    environment: *app-env
+    command: ["node", "dist/scripts/prepare.js"]
+    # Lê o snapshot da pasta do repositório: um snapshot novo do perfil ingest é carregado sem rebuild.
+    volumes: ["./data:/app/data:ro"]
+    depends_on:
+      postgres: { condition: service_healthy }
+    restart: "no"
+
+  api:
+    build: { context: ., target: runtime }
+    environment:
+      <<: *app-env
+      PORT: "3000"
+      # Demonstração: expõe o rastreio no corpo. Nunca ligue em produção.
+      DEBUG_RESPONSE: ${DEBUG_RESPONSE:-true}
+    ports: ["127.0.0.1:3000:3000"]
+    depends_on:
+      prepare: { condition: service_completed_successfully }
+      ollama-models: { condition: service_completed_successfully }
+      searxng: { condition: service_started }
+    healthcheck:
+      test: ["CMD", "node", "-e", "fetch('http://localhost:3000/health').then(r=>process.exit(r.ok?0:1)).catch(()=>process.exit(1))"]
+      interval: 10s
+      retries: 30
+
+  test:
+    profiles: [test]
+    build: { context: ., target: test }
+    environment:
+      DATABASE_URL: postgres://getnet:getnet@postgres:5432/getnet
+    depends_on:
+      postgres: { condition: service_healthy }
+
+  # Regenera a base: baixa os sites, gera os embeddings, confere a cobertura e grava o snapshot em ./data.
+  ingest:
+    profiles: [ingest]
+    build: { context: ., target: test }
+    environment: *app-env
+    volumes: ["./data:/app/data"]
+    command: ["npm", "run", "ingest"]
+    depends_on:
+      ollama-models: { condition: service_completed_successfully }
+
+  eval:
+    profiles: [eval]
+    image: node:26.14.0-slim
+    working_dir: /eval
+    volumes: ["./eval:/eval"]
+    environment:
+      API_URL: http://api:3000
+      PROMPTFOO_DISABLE_TELEMETRY: "1"
+      PROMPTFOO_DISABLE_UPDATE: "1"
+    command: ["npx", "-y", "promptfoo@0.127", "eval", "-c", "promptfooconfig.yaml", "--no-cache", "--max-concurrency", "1", "--no-progress-bar"]
+    depends_on:
+      api: { condition: service_healthy }
+
+volumes:
+  pgdata:
+  ollama:

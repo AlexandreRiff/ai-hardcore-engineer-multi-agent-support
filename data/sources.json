@@ -1,0 +1,40 @@
+{
+  "sources": [
+    {
+      "sitemap": "https://site.getnet.com.br/sitemap_index.xml",
+      "region": "br",
+      "language": "pt"
+    },
+    {
+      "sitemap": "https://www.getnet.net/en/sitemap.xml",
+      "region": "global",
+      "language": "en"
+    }
+  ],
+  "exclude": [
+    "-hml",
+    "teste",
+    "-test",
+    "test-",
+    "copy",
+    "copia",
+    "formulario",
+    "/form",
+    "sucesso",
+    "obrigado",
+    "gracias",
+    "santander-",
+    "/partners",
+    "/partner-",
+    "downloads",
+    "-old",
+    "/legal/",
+    "politica-de-privacidade",
+    "/vivoempresas",
+    "/hypera",
+    "/vettore",
+    "/fve-",
+    "/ofertas-b",
+    "/error"
+  ]
+}

@@ -1,0 +1,535 @@
+{
+  "expected": 350,
+  "ingested": 334,
+  "copies": [
+    {
+      "url": "https://site.getnet.com.br/sustentabilidade/",
+      "copy_of": "https://site.getnet.com.br/esg/"
+    },
+    {
+      "url": "https://site.getnet.com.br/bem-vindo/",
+      "copy_of": "https://site.getnet.com.br/boas-vindas/"
+    },
+    {
+      "url": "https://site.getnet.com.br/central-de-ajuda/",
+      "copy_of": "https://site.getnet.com.br/get-ajuda/"
+    },
+    {
+      "url": "https://site.getnet.com.br/ecommerce/",
+      "copy_of": "https://site.getnet.com.br/getcheckout/"
+    },
+    {
+      "url": "https://site.getnet.com.br/bandeiras/",
+      "copy_of": "https://site.getnet.com.br/cartoes-aceitos/"
+    },
+    {
+      "url": "https://site.getnet.com.br/bem-vindos/habilite-mais-bandeiras/",
+      "copy_of": "https://site.getnet.com.br/cartoes-aceitos/"
+    },
+    {
+      "url": "https://site.getnet.com.br/bem-vindos/app-getnet/",
+      "copy_of": "https://site.getnet.com.br/get-ajuda-cadastro/como-finalizar-seu-cadastro-no-aplicativo-getnet-brasil-e-comecar-a-aceitar-pagamentos/"
+    },
+    {
+      "url": "https://site.getnet.com.br/pagamentos-pelo-whatsapp/",
+      "copy_of": "https://site.getnet.com.br/link-de-pagamento/"
+    },
+    {
+      "url": "https://site.getnet.com.br/get-ajuda-maquininha/adquirindo-nossos-produtos-e-servicos/",
+      "copy_of": "https://site.getnet.com.br/todas-as-maquininhas/"
+    }
+  ],
+  "gone_at_source": [
+    {
+      "url": "https://site.getnet.com.br/aba-nossas-iniciativas/",
+      "reason": "redirect_offsite"
+    },
+    {
+      "url": "https://site.getnet.com.br/bem-vindos/portal-do-cliente/",
+      "reason": "redirect_offsite"
+    },
+    {
+      "url": "https://www.getnet.net/en/resources/client-stories/connects-sep-uruguay",
+      "reason": "http_404"
+    },
+    {
+      "url": "https://www.getnet.net/en/resources/client-stories/connects-soft-restaurant",
+      "reason": "http_404"
+    },
+    {
+      "url": "https://www.getnet.net/en/resources/client-stories/connects-koin",
+      "reason": "http_404"
+    },
+    {
+      "url": "https://www.getnet.net/en/resources/client-stories/upi",
+      "reason": "http_404"
+    },
+    {
+      "url": "https://www.getnet.net/en/resources/client-stories/connects-elecctro",
+      "reason": "http_404"
+    }
+  ],
+  "failures": [],
+  "not_html": [],
+  "excluded_by_rule": [
+    {
+      "url": "https://site.getnet.com.br/downloads/documento-socioambiental/",
+      "rules": [
+        "downloads"
+      ]
+    },
+    {
+      "url": "https://site.getnet.com.br/downloads/indice-comercio-varejista/",
+      "rules": [
+        "downloads"
+      ]
+    },
+    {
+      "url": "https://site.getnet.com.br/vettore/",
+      "rules": [
+        "/vettore"
+      ]
+    },
+    {
+      "url": "https://site.getnet.com.br/politica-de-privacidade/",
+      "rules": [
+        "politica-de-privacidade"
+      ]
+    },
+    {
+      "url": "https://site.getnet.com.br/hypera/",
+      "rules": [
+        "/hypera"
+      ]
+    },
+    {
+      "url": "https://site.getnet.com.br/vivoempresas/faq/",
+      "rules": [
+        "/vivoempresas"
+      ]
+    },
+    {
+      "url": "https://site.getnet.com.br/politica-de-privacidade/formulario-de-solicitacao-dos-direitos-dos-titulares/",
+      "rules": [
+        "formulario",
+        "/form",
+        "politica-de-privacidade"
+      ]
+    },
+    {
+      "url": "https://site.getnet.com.br/split-de-pagamento/formulario-de-split-pagamento/sucesso/",
+      "rules": [
+        "formulario",
+        "/form",
+        "sucesso"
+      ]
+    },
+    {
+      "url": "https://site.getnet.com.br/blog-teste-v1w/",
+      "rules": [
+        "teste",
+        "-test"
+      ]
+    },
+    {
+      "url": "https://site.getnet.com.br/vivoempresas/",
+      "rules": [
+        "/vivoempresas"
+      ]
+    },
+    {
+      "url": "https://site.getnet.com.br/home-copy-redirects/",
+      "rules": [
+        "copy"
+      ]
+    },
+    {
+      "url": "https://site.getnet.com.br/downloads/documentos-produtos/",
+      "rules": [
+        "downloads"
+      ]
+    },
+    {
+      "url": "https://site.getnet.com.br/teste-target/",
+      "rules": [
+        "teste"
+      ]
+    },
+    {
+      "url": "https://site.getnet.com.br/parcerias-old/pos-digital/",
+      "rules": [
+        "-old"
+      ]
+    },
+    {
+      "url": "https://site.getnet.com.br/teste-ggsb/",
+      "rules": [
+        "teste"
+      ]
+    },
+    {
+      "url": "https://site.getnet.com.br/link-de-pagamento/habilitar-getpay/solicitar/sucesso/",
+      "rules": [
+        "sucesso"
+      ]
+    },
+    {
+      "url": "https://site.getnet.com.br/cartoes-aceitos-hml-2/",
+      "rules": [
+        "-hml"
+      ]
+    },
+    {
+      "url": "https://site.getnet.com.br/ofertas-b/",
+      "rules": [
+        "/ofertas-b"
+      ]
+    },
+    {
+      "url": "https://site.getnet.com.br/parcerias-old/ecommerce/",
+      "rules": [
+        "-old"
+      ]
+    },
+    {
+      "url": "https://site.getnet.com.br/downloads/documentos-ouvidoria/",
+      "rules": [
+        "downloads"
+      ]
+    },
+    {
+      "url": "https://site.getnet.com.br/downloads/regulamentos/",
+      "rules": [
+        "downloads"
+      ]
+    },
+    {
+      "url": "https://site.getnet.com.br/santander-abc-pj/",
+      "rules": [
+        "santander-"
+      ]
+    },
+    {
+      "url": "https://site.getnet.com.br/santander-mobile-pfb/",
+      "rules": [
+        "santander-"
+      ]
+    },
+    {
+      "url": "https://site.getnet.com.br/santander-mobile-pfc/",
+      "rules": [
+        "santander-"
+      ]
+    },
+    {
+      "url": "https://site.getnet.com.br/downloads/politicas/",
+      "rules": [
+        "downloads"
+      ]
+    },
+    {
+      "url": "https://site.getnet.com.br/downloads/",
+      "rules": [
+        "downloads"
+      ]
+    },
+    {
+      "url": "https://site.getnet.com.br/fve-tahto/",
+      "rules": [
+        "/fve-"
+      ]
+    },
+    {
+      "url": "https://site.getnet.com.br/fve-zaz/",
+      "rules": [
+        "/fve-"
+      ]
+    },
+    {
+      "url": "https://site.getnet.com.br/santander-mobile-pf/",
+      "rules": [
+        "santander-"
+      ]
+    },
+    {
+      "url": "https://site.getnet.com.br/santander-mobile-pj/",
+      "rules": [
+        "santander-"
+      ]
+    },
+    {
+      "url": "https://www.getnet.net/en/partners",
+      "rules": [
+        "/partners"
+      ]
+    },
+    {
+      "url": "https://www.getnet.net/en/legal/privacy-policy",
+      "rules": [
+        "/legal/"
+      ]
+    },
+    {
+      "url": "https://www.getnet.net/en/legal/cookies",
+      "rules": [
+        "/legal/"
+      ]
+    },
+    {
+      "url": "https://www.getnet.net/en/legal/legal-notice",
+      "rules": [
+        "/legal/"
+      ]
+    },
+    {
+      "url": "https://www.getnet.net/en/legal/relatorio-de-transparencia",
+      "rules": [
+        "/legal/"
+      ]
+    },
+    {
+      "url": "https://www.getnet.net/en/legal/conduct-and-canal-abierto",
+      "rules": [
+        "/legal/"
+      ]
+    },
+    {
+      "url": "https://www.getnet.net/en/resources/client-stories/partner-aevi",
+      "rules": [
+        "/partner-"
+      ]
+    }
+  ],
+  "template_lines": [
+    {
+      "source": "https://site.getnet.com.br/sitemap_index.xml",
+      "pages": 140,
+      "line": "× getnet - a solução ideal para o seu negócio"
+    },
+    {
+      "source": "https://site.getnet.com.br/sitemap_index.xml",
+      "pages": 140,
+      "line": "nosso sistema de contratação está em manutenção no momento. deixe seus dados e um especialista da getnet entrará em contato para ajudar você a concluir seu pedi"
+    },
+    {
+      "source": "https://site.getnet.com.br/sitemap_index.xml",
+      "pages": 140,
+      "line": "adquira agora e venda mais!"
+    },
+    {
+      "source": "https://site.getnet.com.br/sitemap_index.xml",
+      "pages": 97,
+      "line": "com as principais dicas e informações:"
+    },
+    {
+      "source": "https://www.getnet.net/en/sitemap.xml",
+      "pages": 31,
+      "line": "instant payments: from local adoption to cross-border growth"
+    },
+    {
+      "source": "https://www.getnet.net/en/sitemap.xml",
+      "pages": 31,
+      "line": "head of corporates at getnet europe"
+    },
+    {
+      "source": "https://www.getnet.net/en/sitemap.xml",
+      "pages": 31,
+      "line": "the next storefront is an ai shopping agent"
+    },
+    {
+      "source": "https://www.getnet.net/en/sitemap.xml",
+      "pages": 31,
+      "line": "global head of data & agentic commerce"
+    },
+    {
+      "source": "https://www.getnet.net/en/sitemap.xml",
+      "pages": 31,
+      "line": "how apac merchants can crack the latam opportunity"
+    },
+    {
+      "source": "https://www.getnet.net/en/sitemap.xml",
+      "pages": 31,
+      "line": "head of global accounts, asia"
+    },
+    {
+      "source": "https://www.getnet.net/en/sitemap.xml",
+      "pages": 31,
+      "line": "why developer collaboration no longer stops at hackathons"
+    },
+    {
+      "source": "https://www.getnet.net/en/sitemap.xml",
+      "pages": 31,
+      "line": "head of global product at getnet."
+    },
+    {
+      "source": "https://www.getnet.net/en/sitemap.xml",
+      "pages": 31,
+      "line": "health & beauty payments in 2026: care, confidence and performance"
+    },
+    {
+      "source": "https://www.getnet.net/en/sitemap.xml",
+      "pages": 31,
+      "line": "agentic payments: the next frontier in digital commerce"
+    },
+    {
+      "source": "https://www.getnet.net/en/sitemap.xml",
+      "pages": 31,
+      "line": "payments infrastructure will define performance in the travel sector"
+    },
+    {
+      "source": "https://www.getnet.net/en/sitemap.xml",
+      "pages": 31,
+      "line": "why retailers must treat payments as a core strategy"
+    },
+    {
+      "source": "https://www.getnet.net/en/sitemap.xml",
+      "pages": 31,
+      "line": "how people prefer to pay in portugal"
+    },
+    {
+      "source": "https://www.getnet.net/en/sitemap.xml",
+      "pages": 31,
+      "line": "the mobile payment revolution in latin america"
+    },
+    {
+      "source": "https://www.getnet.net/en/sitemap.xml",
+      "pages": 31,
+      "line": "the evolution of lending solutions for smes"
+    },
+    {
+      "source": "https://www.getnet.net/en/sitemap.xml",
+      "pages": 31,
+      "line": "head of value added services and products"
+    },
+    {
+      "source": "https://www.getnet.net/en/sitemap.xml",
+      "pages": 31,
+      "line": "encryption vs tokenisation: which is best for your business?"
+    },
+    {
+      "source": "https://www.getnet.net/en/sitemap.xml",
+      "pages": 31,
+      "line": "the role payments play in elevating travel and tourism"
+    },
+    {
+      "source": "https://www.getnet.net/en/sitemap.xml",
+      "pages": 31,
+      "line": "commercial planning director at getnet europe"
+    },
+    {
+      "source": "https://www.getnet.net/en/sitemap.xml",
+      "pages": 31,
+      "line": "the future of ecommerce: how modern shoppers are changing the way they pay"
+    },
+    {
+      "source": "https://www.getnet.net/en/sitemap.xml",
+      "pages": 31,
+      "line": "chief sales officer at getnet brazil"
+    },
+    {
+      "source": "https://www.getnet.net/en/sitemap.xml",
+      "pages": 31,
+      "line": "the 2025 payments landscape in spain and portugal"
+    },
+    {
+      "source": "https://www.getnet.net/en/sitemap.xml",
+      "pages": 31,
+      "line": "a year in review: the key fintech developments that shaped 2024"
+    },
+    {
+      "source": "https://www.getnet.net/en/sitemap.xml",
+      "pages": 31,
+      "line": "celebrating getnet argentina’s fourth anniversary"
+    },
+    {
+      "source": "https://www.getnet.net/en/sitemap.xml",
+      "pages": 31,
+      "line": "understanding generational shopping preferences."
+    },
+    {
+      "source": "https://www.getnet.net/en/sitemap.xml",
+      "pages": 31,
+      "line": "the future of cross-border payments in latin america"
+    },
+    {
+      "source": "https://www.getnet.net/en/sitemap.xml",
+      "pages": 31,
+      "line": "optimising your checkout process"
+    },
+    {
+      "source": "https://www.getnet.net/en/sitemap.xml",
+      "pages": 31,
+      "line": "global products director at pagonxt merchant"
+    },
+    {
+      "source": "https://www.getnet.net/en/sitemap.xml",
+      "pages": 31,
+      "line": "navigating the payment landscape: top tips for smes in choosing the right partner"
+    },
+    {
+      "source": "https://www.getnet.net/en/sitemap.xml",
+      "pages": 31,
+      "line": "what are the most popular payment trends in mexico?"
+    },
+    {
+      "source": "https://www.getnet.net/en/sitemap.xml",
+      "pages": 31,
+      "line": "how is mexico harnessing the travel boom?"
+    },
+    {
+      "source": "https://www.getnet.net/en/sitemap.xml",
+      "pages": 31,
+      "line": "director of commercial open market, getnet mexico"
+    },
+    {
+      "source": "https://www.getnet.net/en/sitemap.xml",
+      "pages": 31,
+      "line": "travel and tourism: 2024 payment trends"
+    },
+    {
+      "source": "https://www.getnet.net/en/sitemap.xml",
+      "pages": 31,
+      "line": "global head of corporate sales pagonxt merchant"
+    },
+    {
+      "source": "https://www.getnet.net/en/sitemap.xml",
+      "pages": 30,
+      "line": "what´s next for the latin america payments ecosystem?"
+    },
+    {
+      "source": "https://www.getnet.net/en/sitemap.xml",
+      "pages": 30,
+      "line": "head of global product management, pagonxt merchant"
+    },
+    {
+      "source": "https://www.getnet.net/en/sitemap.xml",
+      "pages": 30,
+      "line": "how can merchants prepare for the holiday season?"
+    },
+    {
+      "source": "https://www.getnet.net/en/sitemap.xml",
+      "pages": 30,
+      "line": "education in the digital age: the adoption of digital payments"
+    },
+    {
+      "source": "https://www.getnet.net/en/sitemap.xml",
+      "pages": 30,
+      "line": "how next-gen payments can help merchants meet esg objectives"
+    },
+    {
+      "source": "https://www.getnet.net/en/sitemap.xml",
+      "pages": 30,
+      "line": "how merchants should prepare for the next generation of shoppers"
+    },
+    {
+      "source": "https://www.getnet.net/en/sitemap.xml",
+      "pages": 30,
+      "line": "why embedded finance is transforming fintech"
+    },
+    {
+      "source": "https://www.getnet.net/en/sitemap.xml",
+      "pages": 30,
+      "line": "head of partnerships at pagonxt"
+    }
+  ]
+}

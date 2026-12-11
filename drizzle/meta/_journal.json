@@ -1,0 +1,20 @@
+{
+  "version": "7",
+  "dialect": "postgresql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "7",
+      "when": 1796761825467,
+      "tag": "20261208203025_enable_vector_and_unaccent",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1796761826873,
+      "tag": "20261208203026_create_core_tables",
+      "breakpoints": true
+    }
+  ]
+}
