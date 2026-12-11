@@ -2,7 +2,7 @@
 
 Assistente de atendimento para lojistas Getnet, construído como uma orquestração de agentes sobre um grafo de estado. Uma única chamada `POST /chat` recebe a mensagem do lojista, e os agentes cooperam para devolver uma resposta útil, com fontes, em JSON.
 
-**Vídeo de apresentação:** _link a adicionar_
+**Vídeo de apresentação:** [youtu.be/lxfrS6Uuaew](https://youtu.be/lxfrS6Uuaew)
 
 ## Começo rápido
 
